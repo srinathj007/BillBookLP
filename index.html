@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OurBillBook - Smart Invoicing for Modern Businesses</title>
+    <meta name="description"
+        content="OurBillBook helps shop owners, freelancers, and small businesses create professional invoices easily. Free invoice generator for Android and Web.">
+
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Ionicons for modern icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="components.js" defer></script>
+</head>
+
+<body>
+    <!-- Abstract Background Elements -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- Navigation -->
+    <header id="header" class="glass-header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <img src="app_logo.png" alt="OurBillBook Logo" class="logo-img">
+                <span class="logo-text">OurBillBook</span>
+            </a>
+
+            <nav class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#cta" class="btn btn-primary pulse-hover">Download App</a>
+            </div>
+
+            <button class="mobile-menu-btn">
+                <ion-icon name="menu-outline"></ion-icon>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- HOME VIEW -->
+        <section id="view-home" class="view-section active-view">
+            <!-- Hero Section -->
+            <section class="hero" id="home-hero">
+                <div class="container hero-content">
+                    <div class="hero-text" data-animate="fade-up">
+                        <div class="badge-pill">
+                            <span class="badge-dot"></span>
+                            v1.0 Available Now
+                        </div>
+                        <h1>Get Your Money <br><span class="text-gradient">Working For You</span></h1>
+                        <p>OurBillBook is the fresh approach to invoicing for freelancers and small businesses. Create
+                            professional bills in seconds, completely free.</p>
+                        <div class="hero-btns">
+                            <a href="https://github.com/Srinath10/ourbillbook/releases/download/v1.0.0/app-release.apk"
+                                class="store-btn apk-download">
+                                <ion-icon name="logo-android"></ion-icon>
+                                <div class="store-text">
+                                    <span>Download via</span>
+                                    <strong>Direct APK</strong>
+                                </div>
+                            </a>
+                            <!-- Store buttons removed as per request -->
+                        </div>
+                    </div>
+                    <div class="hero-image-wrapper" data-animate="fade-left">
+                        <!-- Hero Image Code -->
+                        <div class="hero-blob"></div>
+                        <img id="hero-img" src="hero_mockup.png" alt="OurBillBook App Interface"
+                            class="app-mockup floating">
+
+                        <!-- Floating Card 1: Review -->
+                        <div class="float-card card-1 floating-delayed">
+                            <div class="icon-box warning">
+                                <ion-icon name="star"></ion-icon>
+                            </div>
+                            <div>
+                                <h4>4.7 Rating</h4>
+                                <p>From 100+ Reviews</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Card 2: Downloads -->
+                        <div class="float-card card-2 floating-delayed-2">
+                            <div class="icon-box success">
+                                <ion-icon name="cloud-download"></ion-icon>
+                            </div>
+                            <div>
+                                <h4>1k+ Downloads</h4>
+                                <p>Trusted by Businesses</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Overview -->
+            <section class="section" id="features">
+                <!-- Home Features Decor -->
+                <div class="deco-shape anim-float-slow" style="top: 5%; right: 5%; color: var(--primary);">
+                    <ion-icon name="bulb" style="font-size: 8rem; opacity: 0.08; transform: rotate(15deg);"></ion-icon>
+                </div>
+                <div class="deco-shape anim-float-medium" style="bottom: 5%; left: 5%; color: var(--accent);">
+                    <ion-icon name="rocket"
+                        style="font-size: 6rem; opacity: 0.08; transform: rotate(-15deg);"></ion-icon>
+                </div>
+
+                <div class="container">
+                    <div class="section-header text-center" data-animate="fade-up">
+                        <span class="sub-title">Why Choose Us</span>
+                        <h2>A fresh approach to customer <br> <span class="text-gradient">financial freedom</span></h2>
+                    </div>
+
+                    <div class="features-grid">
+                        <div class="feature-card glass-card">
+                            <div class="feature-icon icon-blue">
+                                <ion-icon name="flash-outline"></ion-icon>
+                            </div>
+                            <h3>Instant Invoicing</h3>
+                            <p>Create professional tax invoices in under 30 seconds. No accounting knowledge needed.</p>
+                            <a href="#" class="learn-more">Learn more <ion-icon name="arrow-forward"></ion-icon></a>
+                        </div>
+
+                        <div class="feature-card glass-card">
+                            <div class="feature-icon icon-rose">
+                                <ion-icon name="layers-outline"></ion-icon>
+                            </div>
+                            <h3>Multi-Business</h3>
+                            <p>Running multiple shops? Manage all of them seamlessly from a single account.</p>
+                            <a href="#" class="learn-more">Learn more <ion-icon name="arrow-forward"></ion-icon></a>
+                        </div>
+
+                        <div class="feature-card glass-card">
+                            <div class="feature-icon icon-violet">
+                                <ion-icon name="shield-checkmark-outline"></ion-icon>
+                            </div>
+                            <h3>Secure & Reliable</h3>
+                            <p>Your data is encrypted and safely stored. Access your invoices anytime, anywhere.</p>
+                            <a href="#" class="learn-more">Learn more <ion-icon name="arrow-forward"></ion-icon></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dynamic Content Section (Split) -->
+            <section class="section split-section overflow-hidden">
+                <div class="container">
+                    <div class="split-layout">
+                        <div class="split-image" data-animate="fade-right">
+                            <div class="abstract-bg"></div>
+                            <!-- Placeholder for feature visualization -->
+                            <div class="feature-visual-card">
+                                <div class="visual-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <div class="visual-content">
+                                    <div class="invoice-row">
+                                        <div class="line w-60"></div>
+                                        <div class="line w-20"></div>
+                                    </div>
+                                    <div class="invoice-row">
+                                        <div class="line w-50"></div>
+                                        <div class="line w-20"></div>
+                                    </div>
+                                    <div class="invoice-row highlight">
+                                        <div class="line w-40"></div>
+                                        <div class="line w-30"></div>
+                                    </div>
+                                    <div class="success-stamp">PAID</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="split-text" data-animate="fade-left">
+                            <span class="sub-title">Security First</span>
+                            <h2>Your money is well protected <br>and secured</h2>
+
+                            <ul class="feature-list">
+                                <li>
+                                    <div class="list-icon"><ion-icon name="lock-closed"></ion-icon></div>
+                                    <div>
+                                        <h4>Bank-grade Security</h4>
+                                        <p>We use 256-bit encryption to keep your financial data safe.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="list-icon"><ion-icon name="cloud-done"></ion-icon></div>
+                                    <div>
+                                        <h4>Auto Cloud Backup</h4>
+                                        <p>Never lose an invoice. Real-time sync across all your devices.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="list-icon"><ion-icon name="document-text"></ion-icon></div>
+                                    <div>
+                                        <h4>Standard Formats</h4>
+                                        <p>GST-compliant invoice formats trusted by CAs and banks.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How It Works -->
+            <section class="section" id="how-it-works">
+                <div class="container">
+                    <div class="section-header text-center">
+                        <span class="sub-title">Simple Process</span>
+                        <h2>Start billing smarter <br> in 5 minutes</h2>
+                    </div>
+
+                    <div class="steps-container">
+                        <!-- Step 1 -->
+                        <div class="step-item">
+                            <div class="step-image">
+                                <div class="step-icon-wrapper">
+                                    <ion-icon name="person-add-outline"></ion-icon>
+                                </div>
+                            </div>
+                            <div class="step-content">
+                                <div class="step-number">01</div>
+                                <h3>Create Account</h3>
+                                <p>Download the app and sign up in seconds with just your mobile number.</p>
+                            </div>
+                        </div>
+                        <!-- Step 2 -->
+                        <div class="step-item reverse">
+                            <div class="step-content">
+                                <div class="step-number">02</div>
+                                <h3>Add Business Details</h3>
+                                <p>Enter your shop name, logo, and address to customize your invoices.</p>
+                            </div>
+                            <div class="step-image">
+                                <div class="step-icon-wrapper" style="color: var(--accent);">
+                                    <ion-icon name="storefront-outline"></ion-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Step 3 -->
+                        <div class="step-item">
+                            <div class="step-image">
+                                <div class="step-icon-wrapper" style="color: var(--accent-secondary);">
+                                    <ion-icon name="receipt-outline"></ion-icon>
+                                </div>
+                            </div>
+                            <div class="step-content">
+                                <div class="step-number">03</div>
+                                <h3>Generate & Share</h3>
+                                <p>Create invoice and share directly via WhatsApp, Email, or Print.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Language Support -->
+            <section class="section bg-gradient-light">
+                <div class="container text-center">
+                    <div class="section-header">
+                        <h2>Made for India 🇮🇳</h2>
+                        <p>Available in your local language</p>
+                    </div>
+                    <div class="lang-grid">
+                        <div class="lang-card">
+                            <span class="lang-char">A</span>
+                            <span>English</span>
+                        </div>
+                        <div class="lang-card">
+                            <span class="lang-char">అ</span>
+                            <span>Telugu</span>
+                        </div>
+                        <div class="lang-card">
+                            <span class="lang-char">अ</span>
+                            <span>Hindi</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="cta-section-wrapper" id="cta">
+                <div class="container">
+                    <div class="cta-box">
+                        <div class="cta-content">
+                            <h2>Save Your Money <br> Get Our App</h2>
+                            <p>Join thousands of businesses growing with OurBillBook today.</p>
+                            <div class="cta-buttons">
+                                <a href="https://github.com/Srinath10/ourbillbook/releases/download/v1.0.0/app-release.apk"
+                                    class="btn btn-success" target="_blank">
+                                    <ion-icon name="logo-android"></ion-icon> Download APK
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- PRICING VIEW -->
+        <section id="view-pricing" class="page-main view-section" style="position: relative;">
+            <div class="deco-shape anim-float-slow" style="top: 15%; left: 8%; color: #F59E0B;">
+                <ion-icon name="wallet" style="font-size: 10rem; opacity: 0.1; transform: rotate(-20deg);"></ion-icon>
+            </div>
+            <div class="deco-shape anim-float-medium" style="bottom: 10%; right: 8%; color: var(--primary);">
+                <ion-icon name="trending-up"
+                    style="font-size: 8rem; opacity: 0.1; transform: rotate(10deg);"></ion-icon>
+            </div>
+
+            <div class="container text-center">
+                <div class="section-header">
+                    <span class="sub-title">Transparent Pricing</span>
+                    <h1 style="font-size: 3.5rem; margin-bottom: 1rem;">Free Forever. <br><span class="text-gradient">No
+                            Hidden Charges.</span></h1>
+                    <p style="font-size: 1.2rem; margin: 0 auto 3rem; max-width: 600px; color: var(--text-body);">We
+                        believe small businesses shouldn't have to pay to get paid. Enjoy all premium features at zero
+                        cost.</p>
+                </div>
+                <div class="glass-card"
+                    style="max-width: 450px; margin: 0 auto; padding: 3rem; border: 2px solid var(--primary); transform: scale(1.05);">
+                    <div class="badge-pill"
+                        style="background: #DCFCE7; color: #166534; padding: 0.5rem 1rem; border-radius: 50px; font-weight: 700; margin-bottom: 1.5rem;">
+                        MOST POPULAR</div>
+                    <h2 style="font-size: 2rem; margin-bottom: 0.5rem;">Standard Plan</h2>
+                    <div style="font-size: 4rem; font-weight: 800; color: var(--text-main); line-height: 1;">₹0 <span
+                            style="font-size: 1.2rem; color: var(--text-light); font-weight: 500;">/ Lifetime</span>
+                    </div>
+                    <ul style="margin: 2.5rem 0; list-style: none; text-align: left; font-size: 1.1rem;">
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.8rem;"><ion-icon
+                                name="checkmark-circle" style="color: var(--primary);"></ion-icon> Unlimited Invoices
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.8rem;"><ion-icon
+                                name="checkmark-circle" style="color: var(--primary);"></ion-icon> Unlimited Businesses
+                        </li>
+                    </ul>
+                    <a href="#cta" class="btn btn-primary" style="width: 100%; padding: 1rem;">Download App Now</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT VIEW -->
+        <section id="view-about" class="page-main view-section" style="position: relative;">
+            <div class="deco-shape anim-float-medium" style="top: 10%; right: 5%; color: var(--primary);">
+                <ion-icon name="people" style="font-size: 8rem; opacity: 0.08; transform: rotate(10deg);"></ion-icon>
+            </div>
+            <div class="deco-shape anim-float-slow" style="bottom: 15%; left: 5%; color: var(--text-main);">
+                <ion-icon name="business"
+                    style="font-size: 10rem; opacity: 0.05; transform: rotate(-10deg);"></ion-icon>
+            </div>
+            <div class="container">
+                <h1 class="text-center" style="margin-bottom: 2rem;">About OurBillBook</h1>
+                <div class="glass-card" style="max-width: 800px; margin: 0 auto;">
+                    <p style="margin-bottom: 1.5rem;">OurBillBook is designed with a simple mission: to empower small
+                        business owners and freelancers in India with a free, easy-to-use, and professional invoicing
+                        solution.</p>
+                    <p style="margin-bottom: 1.5rem;">We understand that managing finances can be complicated. That's
+                        why we built an app that removes the clutter and focuses on what matters most—getting paid on
+                        time.</p>
+                    <h3>Our Values</h3>
+                    <ul style="margin-left: 1.5rem; margin-top: 1rem; color: var(--text-body);">
+                        <li>Simplicity First</li>
+                        <li>Always Free for Small Businesses</li>
+                        <li>Secure and Reliable</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRIVACY VIEW -->
+        <section id="view-privacy" class="page-main view-section" style="position: relative;">
+            <div class="deco-shape anim-float-slow" style="top: 15%; right: 10%; color: var(--accent);">
+                <ion-icon name="shield-checkmark"
+                    style="font-size: 10rem; opacity: 0.08; transform: rotate(15deg);"></ion-icon>
+            </div>
+            <div class="deco-shape anim-float-medium" style="bottom: 10%; left: 8%; color: var(--primary);">
+                <ion-icon name="lock-closed"
+                    style="font-size: 7rem; opacity: 0.08; transform: rotate(-15deg);"></ion-icon>
+            </div>
+            <div class="container">
+                <div class="glass-card" style="padding: 3rem;">
+                    <h1>Privacy Policy</h1>
+                    <p style="margin-bottom: 2rem; color: var(--text-light);">Last updated: January 2026</p>
+                    <h3>1. Information We Collect</h3>
+                    <p style="margin-bottom: 1.5rem;">We collect information you provide directly to us when you create
+                        an account, create an invoice, or communicate with us.</p>
+                    <h3>2. How We Use Information</h3>
+                    <p style="margin-bottom: 1.5rem;">We use the information we collect to provide, maintain, and
+                        improve our services.</p>
+                    <h3>3. Data Security</h3>
+                    <p style="margin-bottom: 1.5rem;">We implement appropriate security measures to protect your
+                        personal information from unauthorized access.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TERMS VIEW -->
+        <section id="view-terms" class="page-main view-section" style="position: relative;">
+            <div class="deco-shape anim-float-medium" style="top: 10%; left: 5%; color: var(--text-main);">
+                <ion-icon name="document-text"
+                    style="font-size: 9rem; opacity: 0.05; transform: rotate(-10deg);"></ion-icon>
+            </div>
+            <div class="deco-shape anim-float-slow" style="bottom: 20%; right: 5%; color: var(--primary);">
+                <ion-icon name="clipboard" style="font-size: 8rem; opacity: 0.08; transform: rotate(10deg);"></ion-icon>
+            </div>
+            <div class="container">
+                <div class="glass-card" style="padding: 3rem;">
+                    <h1>Terms of Service</h1>
+                    <p style="margin-bottom: 2rem; color: var(--text-light);">Last updated: January 2026</p>
+                    <h3>1. Acceptance of Terms</h3>
+                    <p style="margin-bottom: 1.5rem;">By accessing or using OurBillBook, you agree to be bound by these
+                        Terms.</p>
+                    <h3>2. Usage of Service</h3>
+                    <p style="margin-bottom: 1.5rem;">You agree to use the service only for lawful purposes and in
+                        accordance with these Terms.</p>
+                    <h3>3. Limitation of Liability</h3>
+                    <p style="margin-bottom: 1.5rem;">OurBillBook shall not be liable for any indirect, incidental,
+                        special, or consequential damages.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- HELP VIEW -->
+        <section id="view-help" class="page-main view-section" style="position: relative;">
+            <div class="deco-shape anim-float-slow" style="top: 15%; right: 10%; color: #F59E0B;">
+                <ion-icon name="help-buoy" style="font-size: 10rem; opacity: 0.1; transform: rotate(20deg);"></ion-icon>
+            </div>
+            <div class="deco-shape anim-float-medium" style="bottom: 15%; left: 10%; color: var(--primary);">
+                <ion-icon name="headset" style="font-size: 8rem; opacity: 0.1; transform: rotate(-15deg);"></ion-icon>
+            </div>
+            <div class="container">
+                <h1 class="text-center" style="margin-bottom: 3rem;">Frequently Asked Questions</h1>
+                <div class="glass-card" style="max-width: 800px; margin: 0 auto;">
+                    <div style="margin-bottom: 2rem;">
+                        <h3>Is OurBillBook really free?</h3>
+                        <p>Yes! Our basic invoice generation features are completely free to use for small businesses.
+                        </p>
+                    </div>
+                    <div style="margin-bottom: 2rem;">
+                        <h3>How can I add my company logo?</h3>
+                        <p>Go to Settings > Business Profile > Upload Logo.</p>
+                    </div>
+                    <div style="margin-bottom: 2rem;">
+                        <h3>Is my data safe?</h3>
+                        <p>Absolutely. We use industry-standard encryption to protect your business data and do not
+                            share it with third parties.</p>
+                    </div>
+                    <div style="margin-bottom: 2rem;">
+                        <h3>Can I use it on multiple devices?</h3>
+                        <p>Yes, your data is synced to the cloud, so you can access your account from any device with
+                            the mobile app.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT VIEW -->
+        <section id="view-contact" class="page-main view-section" style="position: relative;">
+            <div class="deco-shape anim-float-medium" style="top: 15%; right: 10%; color: var(--accent);">
+                <ion-icon name="mail-open" style="font-size: 8rem; opacity: 0.1; transform: rotate(15deg);"></ion-icon>
+            </div>
+            <div class="deco-shape anim-float-slow" style="bottom: 15%; left: 10%; color: var(--primary);">
+                <ion-icon name="chatbubbles"
+                    style="font-size: 6rem; opacity: 0.1; transform: rotate(-10deg);"></ion-icon>
+            </div>
+
+            <div class="container text-center">
+                <h1 style="margin-bottom: 1rem;">Get in Touch</h1>
+                <p style="margin-bottom: 3rem; color: var(--text-body);">Have a question or need support? We are here to
+                    help.</p>
+                <div class="features-grid" style="max-width: 900px; margin: 0 auto;">
+                    <div class="glass-card text-center">
+                        <div class="feature-icon icon-blue" style="margin: 0 auto 1.5rem;"><ion-icon
+                                name="logo-whatsapp"></ion-icon></div>
+                        <h3>WhatsApp Support</h3>
+                        <p>Chat with us directly for quick assistance.</p>
+                        <a href="https://wa.me/919876543210" target="_blank" class="btn btn-primary">Chat Now</a>
+                    </div>
+                    <div class="glass-card text-center">
+                        <div class="feature-icon icon-rose" style="margin: 0 auto 1.5rem;"><ion-icon
+                                name="mail-outline"></ion-icon></div>
+                        <h3>Email Us</h3>
+                        <p>Send us an email for general inquiries.</p>
+                        <a href="mailto:support@ourbillbook.com" class="btn btn-white-outline"
+                            style="color: var(--primary); border-color: var(--primary);">support@ourbillbook.com</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="logo footer-logo">
+                        <img src="app_logo.png" alt="OurBillBook Logo" class="logo-img"
+                            style="width: 50px; height: 50px; border-radius: 8px;">
+                        OurBillBook
+                    </a>
+                    <p>Financial management for the modern entrepreneur. Simple, Fast, Secure.</p>
+                    <div class="social-links">
+                        <a href="#"><ion-icon name="logo-whatsapp"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                        <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                    </div>
+                </div>
+
+                <div class="footer-nav">
+                    <div class="footer-col">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#pricing">Pricing</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#privacy">Privacy Policy</a></li>
+                            <li><a href="#terms">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#help">Help Center</a></li>
+                            <li><a href="#contact">Report Issue</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 OurBillBook. All rights reserved.</p>
+                <div class="footer-badges">
+                    <span>Made with ❤️ in India</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Scripts -->
+    <script src="script.js" defer></script>
+</body>
+
+</html>
